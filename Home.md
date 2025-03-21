@@ -1,0 +1,3 @@
+Welcome to the ProFactory wiki!
+
+ProFactory is a comprehensive platform designed to streamline the development, training, and deployment of protein language models for various biological applications. This intuitive interface bridges the gap between cutting-edge AI technology and biological research, enabling researchers to harness the power of deep learning models without extensive programming knowledge.
