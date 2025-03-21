@@ -356,11 +356,4 @@ Q9LSD8,MPEEDLVELKFRLYDGSDVGPFQYSPTATVSMLKERIVSEWPKDKKIVPKSASDIKLINAGKILENGKTVAQC
 
 2. Upload the dataset to Hugging Face
 
-- The relevant steps are shown in the following images:
-
-![HF1](/img/HuggingFace/HF1.png)
-![HF2](/img/HuggingFace/HF2.png)
-![HF3](/img/HuggingFace/HF3.png)
-![HF4](/img/HuggingFace/HF4.png)
-
 3. After uploading, use `Owner/Dataset name` as the Custom Dataset Path in VenusFactory
