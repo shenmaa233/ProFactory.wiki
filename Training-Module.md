@@ -1,4 +1,4 @@
-# VenusFactory Training Tab User Guide
+# VenusFactory Training Module User Guide
 
 ## 1. Introduction
 
